@@ -1,69 +1,108 @@
-<div align="center">Omar Husin | Mobile Developer
+<?xml version="1.0" encoding="UTF-8"?>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=30&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Flutter+Developer;Building+Real+Products;Creating+Mobile+Experiences;Welcome+to+My+Batcave" /><br><img src="https://media.giphy.com/media/l0NwGpoOVLTAyUJSo/giphy.gif" width="420"/></div>---
-
-<div align="center">About Me
-
-I'm Omar Husin, a Flutter & Mobile Developer from Egypt🇪🇬 passionate about building scalable and polished mobile applications. I enjoy transforming ideas into real products and continuously improving through hands-on development and challenging projects. My current focus revolves around Flutter, clean architecture, performance optimization, and creating digital experiences that feel smooth, modern, and impactful.
-
-</div>---
-
-<div align="center">Tech Stack
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,cpp,js,html,css,python,cs,firebase,git,github,vscode&theme=dark"/></div>---
-
-<div align="center">GitHub Analytics
-
-<br><img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=i4oofi&layout=compact&theme=tokyonight&hide_border=true"/><br><br><br>
-
-<img src="https://streak-stats.demolab.com?user=i4oofi&theme=tokyonight&hide_border=true&border_radius=15"/></div>---
-
-<div align="center">Featured Projects
-
-<br><table>
-<tr><td align="center" width="33%"><img src="https://img.icons8.com/fluency/96/chat.png" width="90"/><br>WIKI WIKI
-
-Modern social and communication platform focused on seamless interaction and user engagement.
-
-<br><a href="https://play.google.com/store/apps/details?id=com.wiki.wiki.android&hl=en">
-<img src="https://img.shields.io/badge/Google_Play-18181B?style=for-the-badge&logo=google-play&logoColor=white"/>
-</a></td><td align="center" width="33%"><img src="https://img.icons8.com/fluency/96/video-call.png" width="90"/><br>SCARLIVE
-
-Interactive social platform designed for communication and engaging digital experiences.
-
-<br><a href="https://play.google.com/store/apps/details?id=com.scarlive.social&hl=en">
-<img src="https://img.shields.io/badge/Google_Play-18181B?style=for-the-badge&logo=google-play&logoColor=white"/>
-</a></td><td align="center" width="33%"><img src="https://img.icons8.com/fluency/96/dashboard-layout.png" width="90"/><br>AUVNET MANAGEMENT SYSTEM
-
-Management and administration system designed to streamline workflow and operational control.
-
-<br><img src="https://img.shields.io/badge/Private_Project-18181B?style=for-the-badge&logo=vercel&logoColor=white"/></td></tr>
-</table></div>
-
-<div align="center">Contribution Activity
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=i4oofi&theme=tokyonight"/></div>---
-
-<div align="center">Connect
-
-<a href="https://linkedin.com/in/i4oofi">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
-&nbsp;&nbsp;<a href="https://x.com/i4oofi">
-<img src="https://cdn.simpleicons.org/x/ffffff" height="42"/>
-</a>
-&nbsp;&nbsp;<a href="https://instagram.com/i4oofi">
-<img src="https://skillicons.dev/icons?i=instagram" height="45"/>
-</a>
-&nbsp;&nbsp;<a href="mailto:i4oofiii@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
-</a>
-&nbsp;&nbsp;<a href="https://discordapp.com/users/i4oofi">
-<img src="https://skillicons.dev/icons?i=discord" height="45"/>
-</a><br><br>
-
-<img src="https://komarev.com/ghpvc/?username=i4oofi&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge"/></div>---
-
-<div align="center">"It's not who I am underneath, but what I build defines me."
-
-</div>
+<rage__fwuiSystemSettingsCollection>
+  <version value="37" />
+  <configSource>kSettingsConfig_Auto</configSource>
+  <graphics>
+    <tessellation>kSettingLevel_High</tessellation>
+    <shadowQuality>kSettingLevel_Medium</shadowQuality>
+    <farShadowQuality>kSettingLevel_High</farShadowQuality>
+    <reflectionQuality>kSettingLevel_High</reflectionQuality>
+    <mirrorQuality>kSettingLevel_High</mirrorQuality>
+    <ssao>kSettingLevel_High</ssao>
+    <textureQuality>kSettingLevel_High</textureQuality>
+    <particleQuality>kSettingLevel_Medium</particleQuality>
+    <waterQuality>kSettingLevel_High</waterQuality>
+    <volumetricsQuality>kSettingLevel_Medium</volumetricsQuality>
+    <lightingQuality>kSettingLevel_High</lightingQuality>
+    <ambientLightingQuality>kSettingLevel_High</ambientLightingQuality>
+    <anisotropicFiltering value="4" />
+    <dlssIndex value="0" />
+    <dlssQuality value="5" />
+    <dlssSharpen value="0.350000" />
+    <fsr2Index value="0" />
+    <fsr2Sharpen value="0.350000" />
+    <taa>kSettingLevel_High</taa>
+    <fxaaEnabled value="false" />
+    <msaa value="0" />
+    <graphicsQualityPreset value="0.300000" />
+    <hdr value="true" />
+    <hdr10PlusGaming value="false" />
+    <hdrIntensity value="100" />
+    <hdrPeakBrightness value="1000" />
+    <hdrFilmicMode value="true" />
+    <gamma value="15" />
+    <hdrSettingsMigrated value="true" />
+  </graphics>
+  <advancedGraphics>
+    <API>kSettingAPI_Vulkan</API>
+    <locked value="false" />
+    <asyncComputeEnabled value="false" />
+    <transferQueuesEnabled value="true" />
+    <shadowSoftShadows>kSettingLevel_Medium</shadowSoftShadows>
+    <motionBlur value="false" />
+    <motionBlurLimit value="16.000000" />
+    <particleLightingQuality>kSettingLevel_Medium</particleLightingQuality>
+    <waterReflectionSSR value="true" />
+    <waterRefractionQuality>kSettingLevel_High</waterRefractionQuality>
+    <waterReflectionQuality>kSettingLevel_High</waterReflectionQuality>
+    <waterSimulationQuality value="3" />
+    <waterLightingQuality>kSettingLevel_Ultra</waterLightingQuality>
+    <furDisplayQuality>kSettingLevel_Medium</furDisplayQuality>
+    <maxTexUpgradesPerFrame value="5" />
+    <shadowGrassShadows>kSettingLevel_Medium</shadowGrassShadows>
+    <shadowParticleShadows value="true" />
+    <shadowLongShadows value="true" />
+    <directionalShadowsAlpha value="false" />
+    <worldHeightShadowQuality value="0.660000" />
+    <directionalScreenSpaceShadowQuality value="0.660000" />
+    <ambientMaskVolumesHighPrecision value="true" />
+    <scatteringVolumeQuality>kSettingLevel_Medium</scatteringVolumeQuality>
+    <volumetricsRaymarchQuality>kSettingLevel_Medium</volumetricsRaymarchQuality>
+    <volumetricsLightingQuality>kSettingLevel_Medium</volumetricsLightingQuality>
+    <volumetricsRaymarchResolutionUnclamped value="false" />
+    <terrainShadowQuality>kSettingLevel_High</terrainShadowQuality>
+    <damageModelsDisabled value="false" />
+    <decalQuality>kSettingLevel_High</decalQuality>
+    <ssaoFullScreenEnabled value="false" />
+    <ssaoType value="0" />
+    <ssdoSampleCount value="4" />
+    <ssdoUseDualRadii value="false" />
+    <ssdoResolution>kSettingLevel_Low</ssdoResolution>
+    <ssdoTAABlendEnabled value="true" />
+    <ssroSampleCount value="2" />
+    <snowGlints value="true" />
+    <POMQuality>kSettingLevel_High</POMQuality>
+    <probeRelightEveryFrame value="false" />
+    <scalingMode>kSettingScale_Mode1o1</scalingMode>
+    <reflectionMSAA value="0" />
+    <lodScale value="1.000000" />
+    <grassLod value="3.000000" />
+    <pedLodBias value="0.000000" />
+    <vehicleLodBias value="0.000000" />
+    <sharpenIntensity value="1.000000" />
+    <treeQuality>kSettingLevel_High</treeQuality>
+    <deepsurfaceQuality>kSettingLevel_High</deepsurfaceQuality>
+    <treeTessellationEnabled value="false" />
+  </advancedGraphics>
+  <video>
+    <adapterIndex value="0" />
+    <outputIndex value="0" />
+    <resolutionIndex value="15" />
+    <screenWidth value="1920" />
+    <screenHeight value="1200" />
+    <resolutionIndexWindowed value="15" />
+    <screenWidthWindowed value="1920" />
+    <screenHeightWindowed value="1200" />
+    <refreshRateIndex value="1" />
+    <refreshRateNumerator value="60" />
+    <refreshRateDenominator value="1" />
+    <windowed value="2" />
+    <vSync value="1" />
+    <tripleBuffered value="true" />
+    <ReflexSettings>kSettingReflex_Off</ReflexSettings>
+    <pauseOnFocusLoss value="false" />
+    <constrainMousePointer value="false" />
+  </video>
+  <videoCardDescription>NVIDIA NVIDIA T1200 Laptop GPU</videoCardDescription>
+</rage__fwuiSystemSettingsCollection>
