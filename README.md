@@ -1,70 +1,54 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<div align="center">
 
-<rage__fwuiSystemSettingsCollection>
-  <version value="37" />
-  <configSource>kSettingsConfig_Auto</configSource>
-  <graphics>
-    <tessellation>kSettingLevel_High</tessellation>
-    <shadowQuality>kSettingLevel_Medium</shadowQuality>
-    <farShadowQuality>kSettingLevel_High</farShadowQuality>
-    <reflectionQuality>kSettingLevel_High</reflectionQuality>
-    <mirrorQuality>kSettingLevel_High</mirrorQuality>
-    <ssao>kSettingLevel_High</ssao>
-    <textureQuality>kSettingLevel_High</textureQuality>
-    <particleQuality>kSettingLevel_Medium</particleQuality>
-    <waterQuality>kSettingLevel_High</waterQuality>
-    <volumetricsQuality>kSettingLevel_Medium</volumetricsQuality>
-    <lightingQuality>kSettingLevel_High</lightingQuality>
-    <ambientLightingQuality>kSettingLevel_High</ambientLightingQuality>
-    <anisotropicFiltering value="4" />
-    <dlssIndex value="0" />
-    <dlssQuality value="5" />
-    <dlssSharpen value="0.350000" />
-    <fsr2Index value="0" />
-    <fsr2Sharpen value="0.350000" />
-    <taa>kSettingLevel_High</taa>
-    <fxaaEnabled value="false" />
-    <msaa value="0" />
-    <graphicsQualityPreset value="0.300000" />
-    <hdr value="true" />
-    <hdr10PlusGaming value="false" />
-    <hdrIntensity value="100" />
-    <hdrPeakBrightness value="1000" />
-    <hdrFilmicMode value="true" />
-    <gamma value="15" />
-    <hdrSettingsMigrated value="true" />
-  </graphics>
-  <advancedGraphics>
-    <API>kSettingAPI_Vulkan</API>
-    <locked value="false" />
-    <asyncComputeEnabled value="false" />
-    <transferQueuesEnabled value="true" />
-    <shadowSoftShadows>kSettingLevel_Medium</shadowSoftShadows>
-    <motionBlur value="false" />
-    <motionBlurLimit value="16.000000" />
-    <particleLightingQuality>kSettingLevel_Medium</particleLightingQuality>
-    <waterReflectionSSR value="true" />
-    <waterRefractionQuality>kSettingLevel_High</waterRefractionQuality>
-    <waterReflectionQuality>kSettingLevel_High</waterReflectionQuality>
-    <waterSimulationQuality value="3" />
-    <waterLightingQuality>kSettingLevel_Ultra</waterLightingQuality>
-    <furDisplayQuality>kSettingLevel_Medium</furDisplayQuality>
-    <maxTexUpgradesPerFrame value="5" />
-    <shadowGrassShadows>kSettingLevel_Medium</shadowGrassShadows>
-    <shadowParticleShadows value="true" />
-    <shadowLongShadows value="true" />
-    <directionalShadowsAlpha value="false" />
-    <worldHeightShadowQuality value="0.660000" />
-    <directionalScreenSpaceShadowQuality value="0.660000" />
-    <ambientMaskVolumesHighPrecision value="true" />
-    <scatteringVolumeQuality>kSettingLevel_Medium</scatteringVolumeQuality>
-    <volumetricsRaymarchQuality>kSettingLevel_Medium</volumetricsRaymarchQuality>
-    <volumetricsLightingQuality>kSettingLevel_Medium</volumetricsLightingQuality>
-    <volumetricsRaymarchResolutionUnclamped value="false" />
-    <terrainShadowQuality>kSettingLevel_High</terrainShadowQuality>
-    <damageModelsDisabled value="false" />
-    <decalQuality>kSettingLevel_High</decalQuality>
-    <ssaoFullScreenEnabled value="false" />
+# Omar Hussein
+### Flutter Developer | Mobile Apps | IT Support
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Flutter+Developer;3+Apps+Live+on+the+Stores;Bloc+%7C+Clean+Architecture+%7C+Firebase" />
+
+Egypt 🇪🇬 | Open to remote roles
+
+</div>
+
+---
+
+## About
+
+Flutter developer with 20 months of professional experience building and shipping mobile apps (AUVNET, remote, UAE, Jan 2025 - Aug 2026). I have 3 production apps live on the stores, and I also worked 3 months in IT technical support (Remco, 2026). I write clean, tested, maintainable code and I like owning a feature from idea to release.
+
+## What I work with
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,python,git,github,githubactions,vscode&theme=dark"/>
+</div>
+
+- **Mobile:** Flutter, Dart, Bloc/Cubit, Clean Architecture, get_it
+- **Backend and services:** Firebase (Auth, FCM), Supabase, REST APIs
+- **Workflow:** Git, CI/CD, code review
+- **Support:** troubleshooting, user support, clear written and spoken communication
+
+## Featured projects
+
+| App | What it is | Links |
+|:---|:---|:---|
+| **WIKI WIKI** | Social and communication app | [Google Play](https://play.google.com/store/apps/details?id=com.wiki.wiki.android&hl=en) |
+| **SCARLIVE** | Interactive social platform | [Google Play](https://play.google.com/store/apps/details?id=com.scarlive.social&hl=en) |
+| **SocialMate** | Reels, real-time chat, stories, push notifications. Flutter, Supabase, FCM, Bloc | [Source](https://github.com/i4oofi/SocialMate) |
+| **AUVNET Management System** | Internal admin and workflow system (private) | Private |
+
+### WIKI WIKI
+<p align="center"><img src="https://play-lh.googleusercontent.com/ddGXAbd0MNYJpt6G648sRTnUgtL_2mPEmmgN39SS_29C4DZbHoI1TbPkvWAaM8wKnK5dHkt1nKWaQY51cKqS_Q=w240" width="170"/> <img src="https://play-lh.googleusercontent.com/XjE8HyqwG5WwyIND77JIKqZcyQ3SoqWjbGRJU0CCZw-4mhWUuaSjk7fGcBP6taZfWx9CpAD9sLi1ZAT40McVVA=w240" width="170"/> <img src="https://play-lh.googleusercontent.com/75Wryx3hmRWjONR_BSBLc9-DbpbygSdFu6vvF62DIXQwJM9tSAaTGnt8smMxE8mWOIIH9f1Us8zTxIG1jcpflg=w240" width="170"/></p>
+
+### SCARLIVE
+<p align="center"><img src="https://play-lh.googleusercontent.com/EMoUoRoD56Tvl0RY66cG6Et1ECTqu1x0KS4-79d2D32H7NRmIqTCFjUixmuiHB4r0-TpuoVifnyYzTT2ZQHY=w240" width="170"/> <img src="https://play-lh.googleusercontent.com/N3SLq5JB-ciX3TwS-QPWvzROSLP0egkgeGEkdGLWASJGWkLVD76ec0wSlhjBkdIF6D3u3iaffyFErJZX2uSa=w240" width="170"/> <img src="https://play-lh.googleusercontent.com/NVwMSkIdqZe4b_PV_CqyPvk7LWkyx2hDejY72JZUP955kJEW2FXpHK--PFDHJ3PZmMNmqjjg1CvobR5MNWm2=w240" width="170"/></p>
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/i4oofi) | [Email](mailto:i4oofiii@gmail.com) | [X](https://x.com/i4oofi) | [Instagram](https://instagram.com/i4oofi)
+
+<div align="center">
+<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=i4oofi&layout=compact&theme=tokyonight&hide_border=true"/>
+</div>
+
     <ssaoType value="0" />
     <ssdoSampleCount value="4" />
     <ssdoUseDualRadii value="false" />
