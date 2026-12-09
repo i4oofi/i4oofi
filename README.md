@@ -97,6 +97,8 @@ Reels, real-time chat, stories & push notifications.
 
 <a href="https://github.com/i4oofi/SocialMate"><img src="https://img.shields.io/badge/Source-GitHub-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
 
+<p align="center"><img src="assets/media-generation-socialmate-showcase-0-1ea7920e-d09a-4982-8569-cd261956c318.jpg" width="100%"/></p>
+
 </td>
 <td width="50%" valign="top">
 
@@ -105,6 +107,12 @@ Internal admin & workflow desktop system.
 **Flutter Desktop · Private**
 
 <img src="https://img.shields.io/badge/Status-Private-374151?style=for-the-badge" />
+
+<p align="center">
+<img src="assets/media-generation-management-system-dashboard-0-bb7798cf-9a21-4550-a317-c64b8d58d579.jpg" width="100%"/>
+<img src="assets/media-generation-management-system-modules-0-c3345a4c-51e5-46eb-ad9c-d16b211b0bf4.jpg" width="49%"/>
+<img src="assets/media-generation-management-system-analytics-0-203bb76d-2fbd-4f2b-8cf9-6f237ca35f95.jpg" width="49%"/>
+</p>
 
 </td>
 </tr>
